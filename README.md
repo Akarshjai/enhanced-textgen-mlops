@@ -1,89 +1,39 @@
-# Enhanced Text Generation MLOps Project
+# Enhanced Text Generation MLOps
 
-A production-ready text generation system built with LSTM, FastAPI, and industry-grade MLOps practices.
+A planned text generation system intended to demonstrate MLOps practices (LSTM-based model, FastAPI serving, Docker, CI/CD).
 
-## Project Overview
+## Current Status
 
-This project is a comprehensive transformation of a simple Jupyter notebook into an industry-ready, scalable ML system demonstrating professional software engineering and MLOps practices.
+This repository is in an early, pre-implementation state. At the moment it contains only project
+metadata (license, `.gitignore`, this README) and **no source code yet** — no model training
+code, no API, no Dockerfile, and no automated tests or CI pipeline.
 
-### Key Features
+The sections below describe the intended direction of the project so contributors know what to
+build next, not what already exists.
 
-- **Modular Architecture**: Clean, maintainable code organization
-- **FastAPI API**: Production-ready REST API with automatic documentation
-- **Dockerization**: Containerized deployment for easy scaling
-- **CI/CD Pipeline**: Automated testing and deployment with GitHub Actions
-- **Comprehensive Testing**: Unit, integration, and performance tests
-- **Monitoring & Observability**: Prometheus metrics and structured logging
-- **Security**: Input validation, rate limiting, and security scanning
+## Planned Tech Stack
 
-## Project Structure
+- **Python** (implied by the project's `.gitignore`)
+- **LSTM** for text generation
+- **FastAPI** for serving the trained model over a REST API
+- **Docker** for containerized deployment
+- **GitHub Actions** for CI/CD once there is code to test/build
 
-```
-enhanced-textgen-mlops/
-├── src/
-│    ├── data/
-│    ├── models/
-│    ├── api/
-│    ├── utils/
-│    ├── tests/
-│    ├── config/
-│    └── __init__.py
-├── config.yaml
-├── requirements.txt
-├── requirements-dev.txt
-├── pyproject.toml
-├── Dockerfile
-├── README.md
-├── LICENSE
-├── .github/
-│    └── workflows/
-│        └── ci.Yml
-├── docker-compose.yml
-├── scripts/
-└── data/
-```
+## Roadmap
 
-## Installation & Setup
+- [ ] Add the initial model training code (data loading, LSTM model, training script)
+- [ ] Add `requirements.txt` / `pyproject.toml` with pinned dependencies
+- [ ] Add a FastAPI app exposing a text-generation endpoint
+- [ ] Add a Dockerfile for containerized deployment
+- [ ] Add unit tests
+- [ ] Add a GitHub Actions workflow (lint + test) once the above exists
 
-### 1. Clone the Repository
+## Contributing
 
-```bash
-git clone https://github.com/Akarshjai/enhanced-textgen-mlops.git
-cd enhanced-textgen-mlops
-```
+Since there is no code yet, the most useful contribution right now is a first working version of
+the training script and/or the API skeleton described above. Please keep the README in sync with
+whatever is actually implemented in each change.
 
-### 2. Create Virtual Environment
+## License
 
-```bash
-python -m venv venv
-source venv/bin/activate  # On Windows: venv\Scripts\activate
-```
-
-### 3. Install Dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
-## Usage
-
-### Training the Model
-
-```bash
-python train.py
-```
-
-### Starting the API Server
-
-```bash
-uvicorn fastapi-main:app --host 0.0.0.0 --port 8000
-# Or use the Docker container
-docker build -t enhanced-textgen .
-docker run -p 8000:8000 enhanced-textgen
-```
-
-### API Documentation
-
-Visit http://localhost:8000/docs for interactive ASError: No content to encode
-
-Let me create the files with proper content. First, I'll create the README.md file:
+MIT — see [LICENSE](LICENSE).
